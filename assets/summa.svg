@@ -4,7 +4,7 @@
   <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
     <text x="28" y="38" font-size="12" fill="#666">// venture</text>
     <text x="28" y="76" font-size="28" font-weight="700" fill="#fff">Summa Studios</text>
-    <text x="28" y="104" font-size="14" fill="#00ff9c">CEO & Founder  •  creating</text>
+    <text x="28" y="104" font-size="14" fill="#00ff9c">CEO &amp; Founder  •  creating</text>
     <circle cx="410" cy="30" r="5" fill="#00ff9c"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
   </g>
 </svg>
