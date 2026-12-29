@@ -1,15 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
-  <rect width="900" height="220" rx="12" fill="#0a0a0a"/>
-  <rect x="0.5" y="0.5" width="899" height="219" rx="12" fill="none" stroke="#222"/>
-  <circle cx="26" cy="26" r="6" fill="#333"/><circle cx="46" cy="26" r="6" fill="#333"/><circle cx="66" cy="26" r="6" fill="#333"/>
-  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="20">
-    <text x="30" y="85" fill="#666">$ whoami</text>
-    <text x="30" y="125" fill="#fff" font-size="34" font-weight="700">Marvinkek<tspan fill="#00ff9c">_</tspan>
-      <animate attributeName="opacity" values="1;1;0.85;1" dur="3s" repeatCount="indefinite"/></text>
-    <text x="30" y="165" fill="#666">$ cat role.txt</text>
-    <text x="30" y="195" fill="#00ff9c">Builder @ Renoro Enterprise</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <defs>
+    <pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#111" stroke-width="1"/></pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a0a" stop-opacity="0"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+    <clipPath id="c"><rect width="900" height="300" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="900" height="300" fill="#0a0a0a"/>
+    <rect width="900" height="300" fill="url(#g)"/>
+    <rect width="900" height="300" fill="url(#fade)"/>
+    <rect y="0" width="900" height="2" fill="#00ff9c" opacity=".25">
+      <animate attributeName="y" values="0;300;0" dur="6s" repeatCount="indefinite"/>
+    </rect>
   </g>
-  <rect x="318" y="106" width="14" height="26" fill="#00ff9c">
-    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
-  </rect>
+  <rect x=".5" y=".5" width="899" height="299" rx="12" fill="none" stroke="#222"/>
+  <circle cx="26" cy="26" r="6" fill="#ff5f56"/><circle cx="46" cy="26" r="6" fill="#ffbd2e"/><circle cx="66" cy="26" r="6" fill="#27c93f"/>
+  <text x="450" y="31" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#444">marvin@founder:~</text>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
+    <text x="36" y="86" font-size="18" fill="#666">$ whoami</text>
+    <text x="36" y="140" font-size="52" font-weight="700" fill="#fff" letter-spacing="-1">Marvin<tspan fill="#00ff9c">kek</tspan></text>
+    <text x="36" y="188" font-size="18" fill="#666">$ cat roles.txt</text>
+    <text x="36" y="222" font-size="20" fill="#00ff9c">Founder &amp; CEO  <tspan fill="#444">/</tspan> <tspan fill="#fff">Renoro Enterprise</tspan></text>
+    <text x="36" y="252" font-size="20" fill="#00ff9c">Founder &amp; CEO  <tspan fill="#444">/</tspan> <tspan fill="#fff">Summa Studios</tspan></text>
+    <rect x="36" y="265" width="12" height="20" fill="#00ff9c"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+    <text x="864" y="270" text-anchor="end" font-size="12" fill="#333">build // ship // repeat</text>
+  </g>
 </svg>
