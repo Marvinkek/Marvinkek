@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#00e68a"/></marker>
+  </defs>
+  <rect width="900" height="300" rx="12" fill="#0b0c0c"/>
+  <rect width="900" height="300" rx="12" fill="url(#g)"/>
+  <rect x=".5" y=".5" width="899" height="299" rx="12" fill="none" stroke="#fff" stroke-opacity=".08"/>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#ececec">
+    <text x="32" y="38" fill="#6b7070" font-size="13">~/infra  $ tree --live</text>
+    <g fill="#111313" stroke="#00e68a" stroke-opacity=".5">
+      <rect x="40" y="110" width="150" height="80" rx="8"/>
+      <rect x="260" y="60" width="170" height="60" rx="8"/>
+      <rect x="260" y="140" width="170" height="60" rx="8"/>
+      <rect x="260" y="220" width="170" height="60" rx="8"/>
+      <rect x="520" y="60" width="170" height="60" rx="8"/>
+      <rect x="520" y="140" width="170" height="60" rx="8"/>
+      <rect x="520" y="220" width="170" height="60" rx="8"/>
+      <rect x="750" y="110" width="110" height="80" rx="8"/>
+    </g>
+    <g stroke="#00e68a" stroke-opacity=".6" stroke-width="1.5" fill="none" marker-end="url(#a)">
+      <path d="M190 150H225V90H258"/><path d="M190 150H258"/><path d="M190 150H225V250H258"/>
+      <path d="M430 90H518"/><path d="M430 170H518"/><path d="M430 250H518"/>
+      <path d="M690 90H720V140H748"/><path d="M690 170H748"/><path d="M690 250H720V160H748"/>
+    </g>
+    <text x="115" y="146" text-anchor="middle">Proxmox</text><text x="115" y="168" text-anchor="middle" fill="#6b7070" font-size="12">prox.renoro.de</text>
+    <text x="345" y="95" text-anchor="middle">Lagerverwaltung</text><text x="345" y="112" text-anchor="middle" fill="#6b7070" font-size="11">Django · CT</text>
+    <text x="345" y="175" text-anchor="middle">Mail</text><text x="345" y="192" text-anchor="middle" fill="#6b7070" font-size="11">Stalwart · CT</text>
+    <text x="345" y="255" text-anchor="middle">Kamera-Panel</text><text x="345" y="272" text-anchor="middle" fill="#6b7070" font-size="11">Streams · CT</text>
+    <text x="605" y="95" text-anchor="middle">ZumaCraft</text><text x="605" y="112" text-anchor="middle" fill="#6b7070" font-size="11">Paper · Java plugins</text>
+    <text x="605" y="175" text-anchor="middle">Gameserver</text><text x="605" y="192" text-anchor="middle" fill="#6b7070" font-size="11">Pelican · Wings</text>
+    <text x="605" y="255" text-anchor="middle">Backups</text><text x="605" y="272" text-anchor="middle" fill="#6b7070" font-size="11">PBS · stündlich</text>
+    <text x="805" y="146" text-anchor="middle" fill="#00e68a">online</text><text x="805" y="168" text-anchor="middle" fill="#6b7070" font-size="12">renoro.de</text>
+  </g>
+</svg>
